@@ -34,10 +34,17 @@ body {
   color: var(--text-color);
 }
 
-/* Main content area should grow to push footer down */
+/* Main content area with proper spacing and growth behavior */
 .content {
   flex: 1;
-  padding: 40px 0;
+  position: relative;
+  width: 100%;
+  padding: 40px 0 80px;
+}
+
+/* Ensure container padding doesn't override content padding */
+.content.container {
+  padding: 40px 20px 80px;
 }
 
 /* Link styles with smooth color transition */
@@ -221,11 +228,7 @@ footer {
    Form Styles (Registration Page)
    ======================================== */
 
-/* Content wrapper reset - ensure no global background conflicts */
-.content {
-  position: relative;
-  width: 100%;
-}
+
 
 /* Form container with clean, professional design */
 .form-container {
